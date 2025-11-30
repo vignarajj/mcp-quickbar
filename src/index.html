@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP QuickBar</title>
+  <script type="module" src="/main.js" defer></script>
+</head>
+
+<body>
+  <main class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>MCP QuickBar</h1>
+      <p class="subtitle">AI-Powered Tools at Your Fingertips</p>
+    </div>
+
+    <!-- Status Indicator -->
+    <div class="status-bar">
+      <div class="status-indicator">
+        <span class="status-dot"></span>
+        <span id="status-text">Ready</span>
+      </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="quick-actions">
+      <h2>Quick Actions</h2>
+      <div class="action-grid">
+        <button class="action-btn" id="search-btn" data-tool="web_search">
+          <span class="icon">SEARCH</span>
+          <span class="label">Web Search</span>
+        </button>
+        <button class="action-btn" id="github-btn" data-tool="list_github_repos">
+          <span class="icon">GITHUB</span>
+          <span class="label">GitHub Repos</span>
+        </button>
+        <button class="action-btn" id="screenshot-btn" data-tool="take_screenshot">
+          <span class="icon">SCREEN</span>
+          <span class="label">Screenshot</span>
+        </button>
+        <button class="action-btn" id="files-btn" data-tool="list_files">
+          <span class="icon">FILES</span>
+          <span class="label">Local Files</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tool Input Area -->
+    <div class="tool-section" id="tool-section" style="display: none;">
+      <h3 id="tool-title">Tool</h3>
+      <div class="input-group">
+        <input type="text" id="tool-input" placeholder="Enter your query..." />
+        <button id="execute-btn" class="primary-btn">Execute</button>
+      </div>
+    </div>
+
+    <!-- Results Area -->
+    <div class="results-section" id="results-section" style="display: none;">
+      <div class="results-header">
+        <h3>Results</h3>
+        <div class="view-toggle">
+          <button class="toggle-btn active" id="ui-view-btn">UI View</button>
+          <button class="toggle-btn" id="json-view-btn">JSON View</button>
+        </div>
+      </div>
+      <div class="results-content" id="results-content">
+        <p class="placeholder">Results will appear here...</p>
+      </div>
+      <div class="results-json" id="results-json" style="display: none;">
+        <pre id="json-pre"></pre>
+      </div>
+    </div>
+
+    <!-- Available Tools Info -->
+    <div class="info-card">
+      <h3>Available MCP Tools</h3>
+      <ul class="tools-list">
+        <li><strong>Web Search</strong> - Search the web using Serper API</li>
+        <li><strong>GitHub</strong> - List ALL your repositories</li>
+        <li><strong>Screenshot</strong> - Capture screen instantly</li>
+        <li><strong>Local Files</strong> - Browse files and folders on your computer</li>
+      </ul>
+    </div>
+
+    <!-- Window Controls -->
+    <div class="window-controls">
+      <button id="minimize-btn" class="control-btn">Minimize to Tray</button>
+    </div>
+  </main>
+</body>
+
+</html>
